@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-payments-service
+  description: Demo Payments Microservice
+  tags:
+    - sample
+    - payments
+spec:
+  type: service
+  owner: you@example.com
+  lifecycle: experimental
